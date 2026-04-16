@@ -1,0 +1,37 @@
+# ===== 虛擬環境與系統快取 =====
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env/
+
+# ===== 影片處理產生之中介圖檔 =====
+# 忽略所有從 PDF 萃取出的投影片圖片
+*_slide_*.jpg
+
+# ===== 輸出影片 =====
+# 預設忽略產出的 MP4 影片，避免將超大檔案推上 Git
+*.mp4
+output.mp4
+
+# ===== 先前的測試與棄用腳本 =====
+run_ffmpeg.bat
+build_video.py
+calculate_transition.py
+ffmpeg_example.txt
+demo.srt
+
+# ==================================
+#          例外保留區 (白名單)
+# ==================================
+# 確保 Git 一定會追蹤以下我們指定要保留的檔案
+!generate_video.py
+!README.md
+
+# 針對 democase 目錄下的 music 與 podcast 相關檔案 (包含 pdf, srt, mp3 甚至是 mp4) 進行強制保留
+!democase/
+!democase/music*
+!democase/podcast*
+!democase/pocast*
